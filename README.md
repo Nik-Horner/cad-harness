@@ -11,9 +11,9 @@
   <a href="LICENSE">MIT license</a>
 </p>
 
-![A dimensioned bore-block drawing beside a render of the matching STEP solid](assets/drawing-to-step.png)
+![Three CADGenBench V11.4 outputs: a flanged body, an impeller, and an edited mounting housing](assets/cadgenbench-gallery.png)
 
-<p align="center"><sub>Authored example · <a href="examples/bore-block.png">Engineering drawing</a> · <a href="examples/bore-block.step">STEP model</a></sub></p>
+<p align="center"><sub>Rendered from the submitted V11.4 STEP files. Public task inputs · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/132/input.png">132 drawing</a> · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/147/input.png">147 drawing</a> · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/tree/f76f965585817c621d6ea0d150d745adf670e66e/205">205 edit task</a></sub></p>
 
 The harness gives a model CAD tools through MCP. It reads dimensioned drawings, builds solids with build123d and Open Cascade, then reopens the saved STEP to check the geometry. It also handles edits to existing STEP files, with checks for changes outside the requested region.
 
@@ -42,6 +42,15 @@ V11 shares the pinned V10 CAD runtime. To exercise real CAD construction, reject
 ```
 
 [Run on your own drawings](docs/SETUP_V11.md) · [Install pinned benchmark inputs](docs/SETUP_V10.md#3-bench-fixtures-optional)
+
+<details>
+<summary><strong>See the quick-start drawing and STEP model</strong></summary>
+
+![A dimensioned bore-block drawing beside a render of the matching STEP solid](assets/drawing-to-step.png)
+
+[Engineering drawing](examples/bore-block.png) · [Reference STEP model](examples/bore-block.step)
+
+</details>
 
 ## How it works
 

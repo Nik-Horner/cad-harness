@@ -21,6 +21,14 @@ budget and say drawing fidelity stayed unverified internally. The results
 describe those historical submissions. A clean run using this checkout and its
 strict saved verification path has no published score.
 
+## Part gallery
+
+The README gallery renders submitted STEP files for tasks **132** and **147**
+(generation) and **205** (editing). See the [original score record](https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-submissions/blob/main/results.jsonl)
+and [submitted V11.4 archive](https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-submissions/resolve/main/submissions/nik6_cad-ai-v11-4_20261014-200204.zip).
+CADGenBench task inputs are published by Hugging AI4Engineering. The underlying
+CAD geometry is sourced from Mecado. [Input attribution](../third_party/cadgenbench-inputs-v10-NOTICE.md)
+
 ## Run the harness locally
 
 Use the [V11 setup guide](SETUP_V11.md). The pinned input installer downloads
