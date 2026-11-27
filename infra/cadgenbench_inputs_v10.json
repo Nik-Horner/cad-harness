@@ -1,0 +1,1404 @@
+{
+  "schema_version": 1,
+  "repository": "HuggingAI4Engineering/cadgenbench-data",
+  "revision": "f76f965585817c621d6ea0d150d745adf670e66e",
+  "fixtures": [
+    {
+      "id": "101",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "102",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "103",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "104",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "105",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "106",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "107",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "108",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "109",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "110",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "111",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "112",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "113",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "114",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "115",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "116",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "117",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "118",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "119",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "120",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "121",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "122",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "123",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "124",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "125",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "126",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "127",
+      "task_type": "generation",
+      "input_files": [
+        "input.png",
+        "input2.png"
+      ]
+    },
+    {
+      "id": "128",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "129",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "130",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "131",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "132",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "133",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "134",
+      "task_type": "generation",
+      "input_files": [
+        "input.png",
+        "input2.png"
+      ]
+    },
+    {
+      "id": "135",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "136",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "137",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "138",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "139",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "140",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "141",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "142",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "143",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "145",
+      "task_type": "generation",
+      "input_files": [
+        "input.png",
+        "input2.png"
+      ]
+    },
+    {
+      "id": "146",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "147",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "148",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "149",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "150",
+      "task_type": "generation",
+      "input_files": [
+        "input.png"
+      ]
+    },
+    {
+      "id": "201",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "202",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "203",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "204",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "205",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "206",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "207",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "208",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "209",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "211",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "212",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "214",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "215",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "217",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "218",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "224",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "225",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "229",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "230",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "231",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "238",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "240",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "241",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "242",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "243",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "244",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "245",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "246",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "247",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "248",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "249",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    },
+    {
+      "id": "250",
+      "task_type": "editing",
+      "input_files": [
+        "input.step"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "101/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "101/input.png",
+      "size": 824822,
+      "sha256": "0398eccdc09f641bb45c8ccd33956b2acc05685513be05732fcb9faf21f66166"
+    },
+    {
+      "path": "102/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "102/input.png",
+      "size": 902718,
+      "sha256": "f43c3893b09232ebfde8b21063f1cc17c0a3fe5d2f4a12cc3c1d425dadc50935"
+    },
+    {
+      "path": "103/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "103/input.png",
+      "size": 769195,
+      "sha256": "1e1742b985786e529b81576ed26763400215543d214e0a511762cf6af1bed8c5"
+    },
+    {
+      "path": "104/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "104/input.png",
+      "size": 792290,
+      "sha256": "56fffd7b9884ffb52c8d06f5b46d1238cf81d1649bbdd257004c61f19a47aea3"
+    },
+    {
+      "path": "105/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "105/input.png",
+      "size": 904053,
+      "sha256": "c0bb013249f0116a6cd04c0dc724b1474acd1a65dcf38fc13ecd3ef212b25242"
+    },
+    {
+      "path": "106/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "106/input.png",
+      "size": 613771,
+      "sha256": "3b96204333a6b17c210b12a2737e385f52e13b6ee3f1e978c0816939077712db"
+    },
+    {
+      "path": "107/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "107/input.png",
+      "size": 690766,
+      "sha256": "8f8bb2221c13c928c041a95ad50a9766a3e8b43df9f0a521af2314a40807d78c"
+    },
+    {
+      "path": "108/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "108/input.png",
+      "size": 718317,
+      "sha256": "b1c8747704bc95e8dc564690b4505bb044c784106e7be9bd1ad3928f05470ef1"
+    },
+    {
+      "path": "109/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "109/input.png",
+      "size": 825745,
+      "sha256": "29a9c3f648985e91a1b65ad59fad2f32480251e794acb0ab240c148f3ae61140"
+    },
+    {
+      "path": "110/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "110/input.png",
+      "size": 732019,
+      "sha256": "da65a8ea514e89091b5e9c7ee398ffc13299c2c994fd7f56fa891b2975d4bd7a"
+    },
+    {
+      "path": "111/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "111/input.png",
+      "size": 1035532,
+      "sha256": "51268794bc3e92bfaa6f822d34105ffa21bf2b691f1fa1b837f8c9f1a88c84e3"
+    },
+    {
+      "path": "112/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "112/input.png",
+      "size": 712023,
+      "sha256": "7cf97f4238fac3eee957a6462a1657b6e56a34563fefad07041562a656f3ecf8"
+    },
+    {
+      "path": "113/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "113/input.png",
+      "size": 531889,
+      "sha256": "adf523f667b300a2519f657d2cc641486df5067c18a9e75edbdace0a4c3b197e"
+    },
+    {
+      "path": "114/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "114/input.png",
+      "size": 567888,
+      "sha256": "dae99d4a4d9fbac9367253a14d0daac2bc0d7820f772961116f823ab759354a3"
+    },
+    {
+      "path": "115/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "115/input.png",
+      "size": 887314,
+      "sha256": "3c13970e2ecc3497ce68d69d1f50107c615bef97ce561e0b87e0ea7d4f6865b0"
+    },
+    {
+      "path": "116/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "116/input.png",
+      "size": 862936,
+      "sha256": "4901b6270a4eb51c31b25e8b85080082433d5cffc0224acd7df67f89ce29971d"
+    },
+    {
+      "path": "117/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "117/input.png",
+      "size": 876612,
+      "sha256": "b08a509e6f28067131e749ed3125cd1bae1955c3cd5d5db4155634a80527a531"
+    },
+    {
+      "path": "118/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "118/input.png",
+      "size": 824059,
+      "sha256": "d457f352eaa6b3e0ebcb958a119dd3df13f5dc2263592ff1b653f5b99f362ba7"
+    },
+    {
+      "path": "119/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "119/input.png",
+      "size": 632795,
+      "sha256": "9e4ef4e5b14303c0e0dcf090c01b6801601093f49e6180452158a4a0d1ec0c47"
+    },
+    {
+      "path": "120/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "120/input.png",
+      "size": 822241,
+      "sha256": "d67ccf181a9e9ebae248bbcc7cbb2b48eadcafa9ea04a5f63797581e6f718986"
+    },
+    {
+      "path": "121/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "121/input.png",
+      "size": 865882,
+      "sha256": "a7336863a5dabd821bed17fd981b8fd0fd9f333747b981a5a89916731f115ed6"
+    },
+    {
+      "path": "122/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "122/input.png",
+      "size": 671274,
+      "sha256": "d03a2b0654aa81fcc4e176c33923f17d5c3ee9e42f8a041429bbb23452e51dbb"
+    },
+    {
+      "path": "123/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "123/input.png",
+      "size": 702808,
+      "sha256": "2b3f9f63a4c474b43ddaf1a3c036cad66c212a26ed73d920fac737efc39becfb"
+    },
+    {
+      "path": "124/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "124/input.png",
+      "size": 866508,
+      "sha256": "28c93faf5d72407b9b5f7e00eed7e9420e934e43b65f449a96bae00e8ee3c61f"
+    },
+    {
+      "path": "125/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "125/input.png",
+      "size": 901891,
+      "sha256": "8fbb194f9aec1950cac54c061adda291f30bce1243ba2419c6af7ce37f634d50"
+    },
+    {
+      "path": "126/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "126/input.png",
+      "size": 808630,
+      "sha256": "55badb1d12512f82ad4cf8a461c50210d96c2d7f39b15e7f41bd2df9b6b235dc"
+    },
+    {
+      "path": "127/description.yaml",
+      "size": 152,
+      "git_blob_sha1": "0c327eb5a1b48606666de044566f5d750e22838b"
+    },
+    {
+      "path": "127/input.png",
+      "size": 747572,
+      "sha256": "38e4b88748c5da0d7e917b762c872336367af45fa9837f85bd817491857b923c"
+    },
+    {
+      "path": "127/input2.png",
+      "size": 594184,
+      "sha256": "2d6f1e0bf24700ca1184f5a5920abfc679899297aa155c86b81c558409039975"
+    },
+    {
+      "path": "128/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "128/input.png",
+      "size": 805434,
+      "sha256": "55db12e413bd220a47a392ba8295ebb26832d6df5c1eb27519eed680a56cce4f"
+    },
+    {
+      "path": "129/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "129/input.png",
+      "size": 679153,
+      "sha256": "38c8b84f1bbfa1ec0ba8e2c112ad0f242a63f3e141a9a7fa13612de0261074ee"
+    },
+    {
+      "path": "130/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "130/input.png",
+      "size": 594831,
+      "sha256": "5d07fa93358a2be887b49fd6c5c74f00c9538eccf3fe2ca68edd42e99b21b72a"
+    },
+    {
+      "path": "131/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "131/input.png",
+      "size": 825151,
+      "sha256": "b4d645fc39509a9041ade0f0d388a860183062d7f67e13e461ead0353f81929d"
+    },
+    {
+      "path": "132/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "132/input.png",
+      "size": 842652,
+      "sha256": "4c298fda4267db225071922f92cf15de7d5ec1482adcc54a3cb5c8e87e2c5e32"
+    },
+    {
+      "path": "133/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "133/input.png",
+      "size": 684985,
+      "sha256": "78621be2ced6e87bda731a62945c2d2c9422bb955bfe1748b6bbba22086f38db"
+    },
+    {
+      "path": "134/description.yaml",
+      "size": 152,
+      "git_blob_sha1": "0c327eb5a1b48606666de044566f5d750e22838b"
+    },
+    {
+      "path": "134/input.png",
+      "size": 848578,
+      "sha256": "0a5ef8bc22ce404e81f1a9b1293d22320602a40f5ea9333d9053ea99a333ccff"
+    },
+    {
+      "path": "134/input2.png",
+      "size": 827083,
+      "sha256": "a66af7621452b6db98ff93e8811de6f22ca195ea1b22d0b1cb139d689fc79b62"
+    },
+    {
+      "path": "135/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "135/input.png",
+      "size": 491397,
+      "sha256": "333250bad73d404d2c834b3d24e5dc376992368d11ce93f1da47091517b64543"
+    },
+    {
+      "path": "136/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "136/input.png",
+      "size": 823363,
+      "sha256": "259f53ca34c7918e710d17e19d2ce67eaca17b69472b1950e8abb71a893c8fe6"
+    },
+    {
+      "path": "137/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "137/input.png",
+      "size": 578980,
+      "sha256": "bd0de3b8b6dca0e14efce0dd9a25f887ead37c159da36f0492f98b6e1157b87f"
+    },
+    {
+      "path": "138/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "138/input.png",
+      "size": 597239,
+      "sha256": "8b4d011b91306a2e035709b09d1bd0ebe2fc532cd9a966be145ec3688ed23709"
+    },
+    {
+      "path": "139/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "139/input.png",
+      "size": 891316,
+      "sha256": "4762a669a31855e32fa4fe70065ea9da2f764744654b4281d9feb7cabdd4a947"
+    },
+    {
+      "path": "140/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "140/input.png",
+      "size": 732973,
+      "sha256": "14e7cb8d97b13eead8a60cad515d62c49c4cf4611d90b0295efe0f780c5815c4"
+    },
+    {
+      "path": "141/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "141/input.png",
+      "size": 883611,
+      "sha256": "c73e58a6ee9e835bf1caeb45cc36b3043124e64760d250bc24305a2083b3861a"
+    },
+    {
+      "path": "142/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "142/input.png",
+      "size": 585506,
+      "sha256": "bddc6c627ef1f5ba3a1ac0e32fbd2811e58646ed7944b7f5d2168767604ede81"
+    },
+    {
+      "path": "143/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "143/input.png",
+      "size": 1000839,
+      "sha256": "2ed12649376883e21a04a23b4128787a3cf951c31859558461e61ccfd6854963"
+    },
+    {
+      "path": "145/description.yaml",
+      "size": 152,
+      "git_blob_sha1": "0c327eb5a1b48606666de044566f5d750e22838b"
+    },
+    {
+      "path": "145/input.png",
+      "size": 833412,
+      "sha256": "842543a98cadb6dcce727abd7f7110f0f951fb2422a4606671de6f9950f151f3"
+    },
+    {
+      "path": "145/input2.png",
+      "size": 680424,
+      "sha256": "519ba13236b1754e05a5184226be53567acb2f75f96e06d7167c4262133a92ba"
+    },
+    {
+      "path": "146/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "146/input.png",
+      "size": 726427,
+      "sha256": "8408982fc69b5153a6463a7c9c1367a300a57ed5efa4f7f8eb5acb93dd7728b5"
+    },
+    {
+      "path": "147/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "147/input.png",
+      "size": 926277,
+      "sha256": "133a21619a583a23fe131500fe17098760433d7845323304007e1688e3ecad97"
+    },
+    {
+      "path": "148/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "148/input.png",
+      "size": 1179948,
+      "sha256": "23171fe7b889bffa3db9f13cece11d7b24a0cd90551f2f8e512a3b809d5bd5ef"
+    },
+    {
+      "path": "149/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "149/input.png",
+      "size": 876480,
+      "sha256": "107134139b8ed141bc1ce347e8f8d30ee3f919c3419025a7835d55f497fdbbbb"
+    },
+    {
+      "path": "150/description.yaml",
+      "size": 136,
+      "git_blob_sha1": "a2b5fade132ac7577b5cc66e95d0ae805a2d1fc0"
+    },
+    {
+      "path": "150/input.png",
+      "size": 908929,
+      "sha256": "e0817e2f9a627601b15593536dd58785c662d87dc3350b3a4a86a3d0711b1493"
+    },
+    {
+      "path": "201/description.yaml",
+      "size": 230,
+      "git_blob_sha1": "f13316f393fba7993e47ae4ea2e19f7dae1a0c3a"
+    },
+    {
+      "path": "201/input.step",
+      "size": 2804353,
+      "sha256": "07441b9091f7bb766e569d558fc6f2329c31383a870d79642e5123034d9a5c4c"
+    },
+    {
+      "path": "202/description.yaml",
+      "size": 394,
+      "git_blob_sha1": "6051ce8057a627e92d2f432f9aa8b2deec505453"
+    },
+    {
+      "path": "202/input.step",
+      "size": 17927439,
+      "sha256": "661210dec702f8347603884bec0476da0a1af5376a55bf842c45ba25181e2860"
+    },
+    {
+      "path": "203/description.yaml",
+      "size": 138,
+      "git_blob_sha1": "61656476bba74f1b0e71e74f54e9951ffecd0106"
+    },
+    {
+      "path": "203/input.step",
+      "size": 3763600,
+      "sha256": "2a029868cd4517774379695ec5c5928a98a7d10ff999520c0dbce6c3cf79935e"
+    },
+    {
+      "path": "204/description.yaml",
+      "size": 275,
+      "git_blob_sha1": "b9ddecc3f69c97041716560468fc2c5c80c483ab"
+    },
+    {
+      "path": "204/input.step",
+      "size": 1387947,
+      "sha256": "fd0538f5035022fb749438f2dd121c2632c046ac05f3d48c224750e79b5ede3e"
+    },
+    {
+      "path": "205/description.yaml",
+      "size": 445,
+      "git_blob_sha1": "689686910cab24bbabaaa087c3d34d0b6e8d38ca"
+    },
+    {
+      "path": "205/input.step",
+      "size": 1054594,
+      "sha256": "ec01cc4fff0e9c24aa8a1e74c5f0c12f1a313592db7ce0825bbee1adc3600bc3"
+    },
+    {
+      "path": "206/description.yaml",
+      "size": 254,
+      "git_blob_sha1": "e287525bf146a75b079a4001f82139012994030e"
+    },
+    {
+      "path": "206/input.step",
+      "size": 4966950,
+      "sha256": "7f32ef2ce2202caafd7565499f5de82ebcf16128b13917ca0acc31ee4765a867"
+    },
+    {
+      "path": "207/description.yaml",
+      "size": 343,
+      "git_blob_sha1": "36c518711c7505216bc635ae9dee8676bbe7c468"
+    },
+    {
+      "path": "207/input.step",
+      "size": 2173702,
+      "sha256": "0b2c689b1ec09c362c334a9b6c9714a5e4d658295f7f16078f5588472721dd26"
+    },
+    {
+      "path": "208/description.yaml",
+      "size": 239,
+      "git_blob_sha1": "221007fcb858d7331d77826450537f0a6025c864"
+    },
+    {
+      "path": "208/input.step",
+      "size": 4728623,
+      "sha256": "15235cc9364c4e8b24f209c362311ee3948a7db5d9471fa0d6597862a8d9e4fa"
+    },
+    {
+      "path": "209/description.yaml",
+      "size": 135,
+      "git_blob_sha1": "6f8b9bc28c66905c890c4589e667f66e120a680e"
+    },
+    {
+      "path": "209/input.step",
+      "size": 606662,
+      "sha256": "41294ea679a2e90a7d6a746bf761cb438c0dbebd110a6dd96d712f565e7c6457"
+    },
+    {
+      "path": "211/description.yaml",
+      "size": 219,
+      "git_blob_sha1": "0122bbdc5b07345ea344a0eb78f5be64a2432396"
+    },
+    {
+      "path": "211/input.step",
+      "size": 9922116,
+      "sha256": "a1f6609f6304b4ccc55b6179bc3e8b1cd7bf2861798fb3610c2d118787cc054f"
+    },
+    {
+      "path": "212/description.yaml",
+      "size": 388,
+      "git_blob_sha1": "6fbb59cc068e81ffe7634eae042fc6797d435103"
+    },
+    {
+      "path": "212/input.step",
+      "size": 2924523,
+      "sha256": "c3f10f89ccbfeaa9dd3e2436359031b02fd4a3860ed6481616635b2ddd4206c3"
+    },
+    {
+      "path": "214/description.yaml",
+      "size": 149,
+      "git_blob_sha1": "9db49cc974d54299978b701a4547ef5cee44814c"
+    },
+    {
+      "path": "214/input.step",
+      "size": 2744881,
+      "sha256": "2acb151d7de97ee3d3e78ca4bccc5005baab0d4c6f1b312b93b3c398d34813c8"
+    },
+    {
+      "path": "215/description.yaml",
+      "size": 198,
+      "git_blob_sha1": "d7ed2560d2dfe865ca59c448690dc8cad768ca76"
+    },
+    {
+      "path": "215/input.step",
+      "size": 1736848,
+      "sha256": "ec440459fa79496a99bfd6cb38106ffa9829192a35063165d70b4bd26743662f"
+    },
+    {
+      "path": "217/description.yaml",
+      "size": 187,
+      "git_blob_sha1": "66fc9d478abc0e6935e3280d4dcb8cfe9be37285"
+    },
+    {
+      "path": "217/input.step",
+      "size": 2177261,
+      "sha256": "dbced691a5f8558611d55978d11660667d60de7adf83869fb9c2cb0e05438c51"
+    },
+    {
+      "path": "218/description.yaml",
+      "size": 178,
+      "git_blob_sha1": "209c87286ce3327bfef447c46a571270df33ba1d"
+    },
+    {
+      "path": "218/input.step",
+      "size": 298718,
+      "sha256": "c8f8106974826cf1ed5b29fb5bd5a75ec61db5016149d88e400fd34a83f6f371"
+    },
+    {
+      "path": "224/description.yaml",
+      "size": 271,
+      "git_blob_sha1": "1de620b20fbe70860a0250524c3bbeff5e8b2a74"
+    },
+    {
+      "path": "224/input.step",
+      "size": 953361,
+      "sha256": "3dcb8bae39fbaab48bdf54adfd584f3ef9b9ab4d6a43eff55b9d907eb4bae4ac"
+    },
+    {
+      "path": "225/description.yaml",
+      "size": 159,
+      "git_blob_sha1": "9aed935d8431f55bd32f5a7b12329a352246b770"
+    },
+    {
+      "path": "225/input.step",
+      "size": 1805361,
+      "sha256": "10f21b8094cc5278e003110ed71e73d82e1a9521b11e6c8436772e719ac11b0a"
+    },
+    {
+      "path": "229/description.yaml",
+      "size": 157,
+      "git_blob_sha1": "c0a94487e9fa843807969019894120c12ee1c4ba"
+    },
+    {
+      "path": "229/input.step",
+      "size": 970131,
+      "sha256": "988171a9ea7fd363bfc15764174ae589c8a460eb5d1097b33268de39602a3a30"
+    },
+    {
+      "path": "230/description.yaml",
+      "size": 213,
+      "git_blob_sha1": "e4ec8d495fa47aa3b353c88f1b7bb89fefe23c91"
+    },
+    {
+      "path": "230/input.step",
+      "size": 1333594,
+      "sha256": "1b7adf1523cfcb9a51d23d4d7ba1a9e8075f8ad971e83cea3d28044eca11436f"
+    },
+    {
+      "path": "231/description.yaml",
+      "size": 165,
+      "git_blob_sha1": "c9b8c73e5d856feaa0051211b61143d74b3d2d1c"
+    },
+    {
+      "path": "231/input.step",
+      "size": 397895,
+      "sha256": "b57a535a8a874f1cae643a812c915f31d4a8cdf6807c0560d290a3354904a81b"
+    },
+    {
+      "path": "238/description.yaml",
+      "size": 157,
+      "git_blob_sha1": "0fe34ea7f2a871269185a973f7ca9bd73ac16e80"
+    },
+    {
+      "path": "238/input.step",
+      "size": 4879229,
+      "sha256": "614b3004651ca70199acfa51e6a2784781dbb4b19f9a6cea05a59ffa1e5e9785"
+    },
+    {
+      "path": "240/description.yaml",
+      "size": 176,
+      "git_blob_sha1": "f6e0f212e173174be7d340e5762d088c833b9b5d"
+    },
+    {
+      "path": "240/input.step",
+      "size": 6614273,
+      "sha256": "255103154d94829412e3850d4174635a1742ba42979d8b3488885c47af066dfb"
+    },
+    {
+      "path": "241/description.yaml",
+      "size": 141,
+      "git_blob_sha1": "8a2d85a0fcb81d0eaaba695142ced8ea2f17e642"
+    },
+    {
+      "path": "241/input.step",
+      "size": 1792836,
+      "sha256": "80fb0fbffea33913b71ac99af89b14bc2930b0f8d3cd9d454aea54d986213a7d"
+    },
+    {
+      "path": "242/description.yaml",
+      "size": 202,
+      "git_blob_sha1": "f39c01a6895d2862bac280ccae0aaef6f5af656d"
+    },
+    {
+      "path": "242/input.step",
+      "size": 6407153,
+      "sha256": "543d217a6913a3009946192e775a25475c4cd4b1def66c12ff8942030809d848"
+    },
+    {
+      "path": "243/description.yaml",
+      "size": 176,
+      "git_blob_sha1": "51fcfc168d018a2546718d5b512d0fd74beccb71"
+    },
+    {
+      "path": "243/input.step",
+      "size": 4482317,
+      "sha256": "4d57202dd151423930d469be8d5d76c508aae127dbf7c5530790cdc23fe629f0"
+    },
+    {
+      "path": "244/description.yaml",
+      "size": 158,
+      "git_blob_sha1": "fa28092f71f2edbb735c4d62ddce38194dc277f9"
+    },
+    {
+      "path": "244/input.step",
+      "size": 1470368,
+      "sha256": "b5c88b6e86debd49f7efd42d89b2047f5f75efb8c0fb841dbf71d395f5dd3d56"
+    },
+    {
+      "path": "245/description.yaml",
+      "size": 259,
+      "git_blob_sha1": "5f313c5fbe0b6e1693dd9b52fbef6759b0d6223b"
+    },
+    {
+      "path": "245/input.step",
+      "size": 1688546,
+      "sha256": "034d4dec7b699002d09eb45de66bd5e6971a91304589e67b105df0cbb7e40084"
+    },
+    {
+      "path": "246/description.yaml",
+      "size": 133,
+      "git_blob_sha1": "28b96ff5e59dea07ffac1506089bc9728da27888"
+    },
+    {
+      "path": "246/input.step",
+      "size": 2828130,
+      "sha256": "b2cb041326ed3b30894426accd00574b7827114193fc9891776ed769da5fac7f"
+    },
+    {
+      "path": "247/description.yaml",
+      "size": 140,
+      "git_blob_sha1": "bd47fb83452b06ace59e2c0ce009c392cdf84b6b"
+    },
+    {
+      "path": "247/input.step",
+      "size": 7471334,
+      "sha256": "bc1239c1df5a8b8949f1bb0fc6f9e11d83bc34388d4b351ec2e534b2dab43941"
+    },
+    {
+      "path": "248/description.yaml",
+      "size": 198,
+      "git_blob_sha1": "fd7e08400eab242839f611f0563b25bbafbe0382"
+    },
+    {
+      "path": "248/input.step",
+      "size": 12377241,
+      "sha256": "e63db92e6db0612a5eaa09d958d35f1552b55b5ac6655154d3ab26b33fcd1b66"
+    },
+    {
+      "path": "249/description.yaml",
+      "size": 199,
+      "git_blob_sha1": "39baa194b27f29f0f529eb68980e1cec6b226ff5"
+    },
+    {
+      "path": "249/input.step",
+      "size": 3341063,
+      "sha256": "0afb7f1989a04638462efb24fcc612bd35ee886522f144a9d91741a7389d77ca"
+    },
+    {
+      "path": "250/description.yaml",
+      "size": 233,
+      "git_blob_sha1": "ccd09177cb3cf29e02c2a12f1c0a5f3f84ddd257"
+    },
+    {
+      "path": "250/input.step",
+      "size": 4787280,
+      "sha256": "273b54c5fb859b15c2a8b4be32959db713e2beb90e9ffbb7ccdb37d150ac45ab"
+    }
+  ]
+}

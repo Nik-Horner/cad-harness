@@ -1,0 +1,48 @@
+# environments / build artifacts
+.venv/
+.venv_v10/
+.DS_Store
+/build/
+dist/
+out/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# run outputs (regenerable)
+results/
+data/review/
+data/corpus/
+
+# large or re-downloadable data
+# bench fixtures: huggingface-cli download HuggingAI4Engineering/cadgenbench-data
+data/bench/
+# NIST PMI set + own reference parts (see docs/DATA-SOURCES.md)
+data/reference/
+data/seed/*
+!data/seed/README.md
+# vendored CalculiX solver (see infra/README.md)
+tools/
+# vendored build123d-mcp (run infra/bootstrap.sh)
+vendor/
+vendor_v10/
+
+# optional official scorer clone — not required for hobby harness
+vendor/cadgenbench/
+
+# secrets / local config
+.env
+!.env.example
+config.json
+*.pem
+runpod_key*
+
+# API keys
+env.local.txt
+*.local.txt
+
+# Next.js app
+web/node_modules/
+web/.next/
+web/.env.local

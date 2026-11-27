@@ -1,0 +1,20 @@
+# V10 runtime only; install with infra/bootstrap_v10.sh.
+# Exclude the broken macOS OCP wheel used by upstream.
+build123d-mcp==0.3.90
+build123d>=0.10,<0.12
+anthropic>=0.40
+openai>=1.66
+numpy
+pillow
+pyyaml>=6,<7
+opencv-python-headless
+mcp>=2,<3
+vtk>=9.3
+bd_warehouse
+resvg-py
+build123d-drafting-helpers>=0.10.0
+defusedxml
+augura
+scipy
+pytest
+cadquery-ocp-novtk!=7.9.3.1.1

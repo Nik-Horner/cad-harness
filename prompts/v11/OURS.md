@@ -1,0 +1,5 @@
+Keep construction and verification one coherent plan. Each geometric reading owns an independently sourced expectation, stable requirement ID and located native check. Include multiplicity, blind/through status, depth, opening face and dependent blends. A source plan cannot verify the candidate or infer a missing callout from it.
+
+Use full precision for analytic source points and shared endpoints. Feature and section datums must exactly match their ledger frames. Changed expectations, planes, curves, joins, measurement metadata or tolerances need a sourced correction; do not move the expectation to fit wrong geometry. Omitted readings persist when publishing changed IDs.
+
+Read complete explicit report pages when required. Unknowns, contradictions and unread pages remain unresolved. Large replies preserve full numeric observations in the full_report receipt and native journal; retrieve omitted facts with read_tool_evidence using its ID, hash and JSON pointer. Historical evidence cannot replace current saved proof.

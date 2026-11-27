@@ -1,0 +1,49 @@
+{
+  "schema": "cadai.v10.public-validity-source.v1",
+  "source_revision": "8ae143221935ecece1d3d4b5141f3afa4e915988",
+  "script_revision": "f76f965585817c621d6ea0d150d745adf670e66e",
+  "files": {
+    "__init__.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/__init__.py",
+      "sha256": "2773effbf4149809cdeac785b702eb00b219b5a3a1629a5b34ac474d5be0958a"
+    },
+    "common/__init__.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/common/__init__.py",
+      "sha256": "adee9ebdfdd099157957a7df8fe29f740c09ab083299e1f13dba4b5f29acc9fc"
+    },
+    "common/validity.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/common/validity.py",
+      "sha256": "981fc7efe8180088c7417ac3bf63854778b69f9b134cccb712e61281279f6bf3"
+    },
+    "common/measurements.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/common/measurements.py",
+      "sha256": "af1caca06bfcc03eb3beed8499f74e8b4e9e15f98be9a85e876d04d76b71234a"
+    },
+    "common/mesh.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/common/mesh.py",
+      "sha256": "50b4312cf55bd4d6aaa3475f35f08879fc40f850b6b594f464814508c1df3a28"
+    },
+    "common/profiling.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/common/profiling.py",
+      "sha256": "d6624a63e2cd149d7df4272b2d27878b748e471ec54627610d9f231dd14b7137"
+    },
+    "eval/__init__.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/eval/__init__.py",
+      "sha256": "d0d37eebc885dbb7f54dfd39e5060c9ddb4f8a54aa804d15c547bbafddceedb8"
+    },
+    "eval/sampling.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/src/cadgenbench/eval/sampling.py",
+      "sha256": "a765e65ab4fd02597bc6b6bdd4b50895e3aac3fb45493814d0d39bd650ea0251"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/huggingface/cadgenbench/8ae143221935ecece1d3d4b5141f3afa4e915988/LICENSE",
+      "sha256": "b7c2666a39f34434177de540d73cfaa2968670311a5ad08dd94ee6637709acc9"
+    },
+    "sanity_check_submission.py": {
+      "url": "https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/resolve/f76f965585817c621d6ea0d150d745adf670e66e/sanity_check_submission.py",
+      "sha256": "671ea3ae0d1b62a3b466eee547e36ecaf7154ed880b9a3a33d24cbf3345ede94"
+    }
+  },
+  "engine_license": "Apache-2.0",
+  "script_dataset_license": "ODC-BY-1.0"
+}

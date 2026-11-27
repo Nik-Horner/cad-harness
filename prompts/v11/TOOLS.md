@@ -1,0 +1,11 @@
+Use tools for concrete new progress. Use analyze for source algebra, Python data and read-only queries; execute is for geometry construction/repair. Analysis preserves revision only after exact native identity proves no shape mutation. Do not create named Shape helpers in analysis.
+
+Keep source-derived JSON-safe data in variables, with stable reading IDs and datum IDs. Use ledger_variable, dims_variable and entries_variable rather than printing and retyping large ledgers. Publish related features, sections, dimensions, requirements and edit_preservation with publish_verification(plan_variable=...). Reconcile explicit requirement IDs. If a stage fails, fix that stage; successful prior stages persist.
+
+Inspect only the native facts needed to resolve the named defect. Use inspect_geometry, cross_sections, depth_map and located feature/section checks for interior material; avoid unbounded is_inside grids. A coordinate measurement on a section point uses metric='coordinate', point='center'|'start'|'end' and axis='x'|'y'|'z'; virtual endpoints and centres need no artificial material span.
+
+A Boolean must intersect real material; coincident faces may silently no-op. Inside BuildPart, primitives auto-add: build separate operands outside it when intersection is intended. Prefer exact analytic geometry and profile radii, select only intended blend edges, and measure actual changes. Validate after every geometry change before later geometry, inspection or banking. If invalid, repair or restore; never overwrite a valid checkpoint with an invalid candidate.
+
+For a reported validity defect, use locate_gate_defects and the available repair resource for that exact class. A saved-STEP gate can fail after a live validation passes. Read its diagnosis and repair the failed candidate while preserving the banked checkpoint. Prefer restoring and reconstructing an invalid recent operation before unrelated local surgery.
+
+Renders and project_diff diagnose form and handedness; they do not prove dimensions, material or preservation. Make another view only for a specific unresolved question or changed geometry. Drawing overlays show filtered annotation ink in grey; resolve an apparent edge loss against original ink before editing. Raw ink includes annotations and is also diagnostic.
