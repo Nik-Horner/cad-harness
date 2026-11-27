@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="#try-it-with-your-agent">Try it with your agent</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#cadgenbench-results">CADGenBench results</a> ·
   <a href="docs/HARNESS_V11.md">Architecture</a> ·
@@ -13,15 +14,29 @@
 
 ![Three CADGenBench V11.4 outputs: a flanged body, an impeller, and an edited mounting housing](assets/cadgenbench-gallery.png)
 
-<p align="center"><sub>Rendered from the submitted V11.4 STEP files. Public task inputs · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/132/input.png">132 drawing</a> · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/147/input.png">147 drawing</a> · <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/tree/f76f965585817c621d6ea0d150d745adf670e66e/205">205 edit task</a></sub></p>
+| 132 drawing | 147 drawing | 205 starting model |
+| :---: | :---: | :---: |
+| <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/132/input.png"><img src="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/resolve/f76f965585817c621d6ea0d150d745adf670e66e/132/input.png" width="260" alt="Engineering drawing for the flanged body"></a> | <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/147/input.png"><img src="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/resolve/f76f965585817c621d6ea0d150d745adf670e66e/147/input.png" width="260" alt="Engineering drawing for the impeller"></a> | <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/blob/f76f965585817c621d6ea0d150d745adf670e66e/205/renders/iso.png"><img src="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/resolve/f76f965585817c621d6ea0d150d745adf670e66e/205/renders/iso.png" width="260" alt="Isometric view of the mounting housing before the edit"></a> |
 
-The harness gives a model CAD tools through MCP. It reads dimensioned drawings, builds solids with build123d and Open Cascade, then reopens the saved STEP to check the geometry. It also handles edits to existing STEP files, with checks for changes outside the requested region.
+<sub>Above are selected V11.4 STEP outputs and their original CADGenBench inputs. <a href="https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data/tree/f76f965585817c621d6ea0d150d745adf670e66e/205">View the task 205 edit instructions.</a></sub>
+
+CAD Harness gives OpenAI and Anthropic models MCP tools to read drawings, build or edit solids, and check the saved STEP geometry against the task requirements.
 
 ## CADGenBench results
 
 ![CADGenBench V11.4 results: 0.8315 overall, 0.8633 generation, 0.7828 editing, and 81 CAD-valid outputs](assets/cadgenbench-results.png)
 
-**V11.4 scored 0.8315 overall** across 49 generation tasks and 32 editing tasks. All 81 outputs passed the benchmark's CAD validity gate. The public results record lists the submission as **unvalidated**. This historical run used Claude Opus 5.5 and saved checkpoints from multiple source revisions. Drawing fidelity remained unverified in that run. The score applies to the historical submission. [Leaderboard](https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench) · [Public results record](https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-submissions/blob/main/results.jsonl) · [Run details](docs/BENCHMARKS.md)
+**V11.4 scored 0.8315 overall**, with CAD-valid outputs for all 81 tasks. The leaderboard lists the historical submission as **unvalidated**. [Leaderboard](https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench) · [Run details](docs/BENCHMARKS.md)
+
+## Try it with your agent
+
+Use the copy button on this prompt, then paste it into your coding agent.
+
+```text
+Clone https://github.com/Nik-Horner/cad-harness and follow its README quick start.
+Run the included drawing dry run without an API key. Tell me what worked and
+where to find the output. Ask me before making any paid model calls.
+```
 
 ## Quick start
 
